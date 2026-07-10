@@ -1,0 +1,12 @@
+.vscode/
+build/
+debug/
+release/
+*.user
+*.pro.user
+*.exe
+*.obj
+*.o
+*.dll
+*.pdb
+*.ilk
