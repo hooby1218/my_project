@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>体育馆预约管理系统</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <div>
+        <h1>体育馆预约管理系统</h1>
+        <p id="announcement">公告加载中...</p>
+      </div>
+    </div>
+    <button id="logoutBtn" class="ghost hidden">退出登录</button>
+  </header>
+
+  <main>
+    <section id="authView" class="auth-shell">
+      <div class="intro">
+        <p class="eyebrow">Sports venue booking</p>
+        <h2>清晰、高效地管理场馆预约。</h2>
+        <p>面向学生、教职工、校外人员与管理员的统一预约系统，支持 MySQL 持久化、预约冲突校验、退款与收入统计。</p>
+      </div>
+
+      <div class="auth-grid">
+        <form id="loginForm" class="form-card">
+          <h2>登录</h2>
+          <label>用户名<input name="username" value="student1" required></label>
+          <label>密码<input name="password" type="password" value="123456" required></label>
+          <label>角色
+            <select name="role">
+              <option value="student">学生</option>
+              <option value="staff">教职工</option>
+              <option value="outside">校外人员</option>
+              <option value="admin">管理员</option>
+            </select>
+          </label>
+          <button type="submit">登录</button>
+        </form>
+
+        <form id="registerForm" class="form-card">
+          <h2>注册</h2>
+          <div class="two-col">
+            <label>用户名<input name="username" required></label>
+            <label>密码<input name="password" type="password" required></label>
+            <label>姓名<input name="name" required></label>
+            <label>身份证<input name="idCard" required></label>
+            <label>电话<input name="phone" required></label>
+            <label>角色
+              <select name="role" id="registerRole">
+                <option value="student">学生</option>
+                <option value="staff">教职工</option>
+                <option value="outside">校外人员</option>
+              </select>
+            </label>
+            <label class="student-field">学号<input name="studentId"></label>
+            <label class="college-field">学院<input name="college"></label>
+          </div>
+          <button type="submit">注册</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="userView" class="hidden">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">Reservation</p>
+          <h2 id="userTitle">用户预约</h2>
+        </div>
+        <span id="balanceTag" class="tag"></span>
+      </div>
+      <div class="workspace">
+        <form id="bookingForm" class="panel">
+          <h3>预约场地</h3>
+          <label>场地类型
+            <select id="venueType">
+              <option value="pingpong">乒乓球</option>
+              <option value="badminton">羽毛球</option>
+              <option value="basketball">篮球</option>
+              <option value="volleyball">排球</option>
+              <option value="swimming">游泳馆</option>
+            </select>
+          </label>
+          <label>场地<select id="venueSelect" name="venueId"></select></label>
+          <div class="two-col">
+            <label>日期<input id="bookingDate" name="date" type="date" required></label>
+            <label>人数<input id="peopleCount" name="peopleCount" type="number" min="1" value="1"></label>
+            <label>开始时间<input name="timeStart" type="time" value="08:00" required></label>
+            <label>结束时间<input name="timeEnd" type="time" value="09:00" required></label>
+          </div>
+          <button type="submit">提交预约</button>
+        </form>
+
+        <section class="panel">
+          <h3>我的预约</h3>
+          <div id="myBookings" class="list"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="adminView" class="hidden">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">Administration</p>
+          <h2 id="adminTitle">管理员后台</h2>
+        </div>
+        <button id="refreshAdminBtn" class="ghost">刷新数据</button>
+      </div>
+      <div class="admin-grid">
+        <section class="panel">
+          <h3>全部预约</h3>
+          <div id="adminBookings" class="list"></div>
+        </section>
+        <section class="panel">
+          <h3>用户管理</h3>
+          <div id="adminUsers" class="list"></div>
+        </section>
+        <section class="panel">
+          <h3>场地开放时间</h3>
+          <div id="adminVenues" class="list"></div>
+        </section>
+        <section class="panel">
+          <h3>公告管理</h3>
+          <textarea id="announcementText" rows="4"></textarea>
+          <button id="publishBtn">发布公告</button>
+          <h3 class="subhead">收入统计</h3>
+          <div id="incomeBox" class="stats"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

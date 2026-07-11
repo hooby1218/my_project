@@ -1,0 +1,5 @@
+C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir
+C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/edit_cache.dir
+C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/rebuild_cache.dir
+C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem_autogen_timestamp_deps.dir
+C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem_autogen.dir

@@ -1,0 +1,56 @@
+[
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\SportsVenueBookingSystem_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\build-mingw\\SportsVenueBookingSystem_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/mocs_compilation.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/SportsVenueBookingSystem_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\main.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\main.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/main.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\AdminWindow.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\AdminWindow.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/AdminWindow.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/AdminWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\Datamanager.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\Datamanager.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/Datamanager.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/Datamanager.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\InfoDetails.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\InfoDetails.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/InfoDetails.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/InfoDetails.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\LoginDialog.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\LoginDialog.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/LoginDialog.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/LoginDialog.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\MainMindow.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\MainMindow.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/MainMindow.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/MainMindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\RegisterDialog.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\RegisterDialog.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/RegisterDialog.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/RegisterDialog.cpp.obj"
+},
+{
+  "directory": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw",
+  "command": "E:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/SportsVenueBookingSystem_autogen/include -isystem E:/Qt/6.11.1/mingw_64/include/QtCore -isystem E:/Qt/6.11.1/mingw_64/include -isystem E:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem E:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem E:/Qt/6.11.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\SportsVenueBookingSystem.dir\\TimelineWidget.cpp.obj -c C:\\Users\\lenovo\\OneDrive\\Desktop\\软件工程实训\\新建文件夹\\TimelineWidget.cpp",
+  "file": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/TimelineWidget.cpp",
+  "output": "C:/Users/lenovo/OneDrive/Desktop/软件工程实训/新建文件夹/build-mingw/CMakeFiles/SportsVenueBookingSystem.dir/TimelineWidget.cpp.obj"
+}
+]

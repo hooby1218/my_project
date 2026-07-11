@@ -1,0 +1,22 @@
+{
+  "name": "sports-venue-booking-web",
+  "version": "1.0.0",
+  "description": "体育馆预约管理 Web 系统，使用 Node.js、Express 和 MySQL。",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "dev": "nodemon server/app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
